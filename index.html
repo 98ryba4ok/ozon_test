@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/progress.css" />
+    <title>Progress bar</title>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="header__title">Progress</h1>
+    </header>
+    <main>
+      <div class="progress-container"></div>
+
+      <div class="controls">
+        <div class="control">
+          <input
+            id="progress-value"
+            type="number"
+            class="control__input"
+            value="0"
+            min="0"
+            max="100"
+          />
+          <label class="control__label" for="progress-value" >Value</label>
+        </div>
+
+        <div class="control">
+          <label class="toggle">
+            <input
+              id="progress-animate"
+              type="checkbox"
+              class="toggle__input toggle__input--animate"
+            />
+            <span class="toggle__slider"></span>
+          </label>
+          <label class="control__label" for="progress-animate">Animate</label>
+        </div>
+
+        <div class="control">
+          <label class="toggle">
+            <input id="progress-hide" type="checkbox" class="toggle__input toggle__input--hide" />
+            <span class="toggle__slider"></span>
+          </label>
+          <label class="control__label" for="progress-hide">Hide</label>
+        </div>
+      </div>
+    </main>
+    <script src="js/progress.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

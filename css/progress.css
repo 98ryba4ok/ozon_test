@@ -1,0 +1,43 @@
+:root {
+  --progress-track-color: #e2e2e2;
+  --progress-arc-color: #1065f9;
+  --progress-transition-duration: 0.3s;
+  --progress-rotate-duration: 1s;
+}
+
+.progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity var(--progress-transition-duration) ease, visibility var(--progress-transition-duration) ease;
+}
+
+.progress--hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.progress--animated {
+  animation: progress-rotate var(--progress-rotate-duration) linear infinite;
+}
+
+.progress__track {
+  stroke: var(--progress-track-color); 
+}
+
+.progress__arc {
+  stroke: var(--progress-arc-color);
+  transition: stroke-dashoffset var(--progress-transition-duration) ease;
+}
+
+
+@keyframes progress-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  } 
+}
